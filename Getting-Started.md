@@ -12,4 +12,5 @@ Once, you have your file you can check the example file ([Example.m](https://git
 
 For now the all the algorithm variants are run we the function are called, soon we will implement a way to do allow the user to select the method he wish to use.
 
-If you plan on reading _.MSH_ file generated with GMSH we should link your Matlab software with the Python engine, this is quite easy and well documented [here](https://fr.mathworks.com/help/matlab/matlab_external/install-the-matlab-engine-for-python.html)
+If you plan on reading _.MSH_ file generated with GMSH we should link your Matlab software with the Python engine, this is quite easy and well documented [here](https://fr.mathworks.com/help/matlab/matlab_external/install-the-matlab-engine-for-python.html) _**[Not necessary anymore]**_
+***
